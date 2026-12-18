@@ -1,28 +1,28 @@
 class Chaintable < Formula
   desc "Command-line client for Chaintable: on-chain SQL, live tables, chain state, and BlockX compute"
   homepage "https://github.com/haimingx/chaintable-cli"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/haimingx/chaintable-cli/releases/download/v0.7.0/chaintable_0.7.0_darwin_arm64.tar.gz"
-      sha256 "449feaef4ca4a10c5bb92a2acc1e51c295fe531dc57fbbc8d340de53a1a10af7"
+      url "https://github.com/haimingx/chaintable-cli/releases/download/v0.8.0/chaintable_0.8.0_darwin_arm64.tar.gz"
+      sha256 "b88df6486887cb7e696a13f043a57043cd4551011466b2ec8799e02a36f404ab"
     end
     on_intel do
-      url "https://github.com/haimingx/chaintable-cli/releases/download/v0.7.0/chaintable_0.7.0_darwin_amd64.tar.gz"
-      sha256 "383b0636738a670e8092403f470dc3c090a94df5a6a7b6ba87b336a962e529a8"
+      url "https://github.com/haimingx/chaintable-cli/releases/download/v0.8.0/chaintable_0.8.0_darwin_amd64.tar.gz"
+      sha256 "439f45ec9b3ca7c0cd0bc6868685b8ddd8b9537eb4becb0c9f404950f8f23347"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/haimingx/chaintable-cli/releases/download/v0.7.0/chaintable_0.7.0_linux_arm64.tar.gz"
-      sha256 "08b8e600fceb6c220f7a7abcf5d5aec2fa18d4248a7ddc12e3e23fa139c9092a"
+      url "https://github.com/haimingx/chaintable-cli/releases/download/v0.8.0/chaintable_0.8.0_linux_arm64.tar.gz"
+      sha256 "543b133ab617ae3ddb0b81454d1476bd1061011d059517f858c8fb0a0757b11a"
     end
     on_intel do
-      url "https://github.com/haimingx/chaintable-cli/releases/download/v0.7.0/chaintable_0.7.0_linux_amd64.tar.gz"
-      sha256 "8d999f53721dc13075aceca09cc791b3aa0a9a8028c51061ce1434e0bdab7c21"
+      url "https://github.com/haimingx/chaintable-cli/releases/download/v0.8.0/chaintable_0.8.0_linux_amd64.tar.gz"
+      sha256 "93c43d0f9b00c8b8766b86c37df8fd2c556ac181fcd6811041deaf959925598d"
     end
   end
 
